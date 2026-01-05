@@ -52,7 +52,7 @@ Bar-Chart-Race-Python/
 ---
 
 ## 🖼 Application Screenshot
-![Application Screenshot]()
+![Application Screenshot](Bar-Chart-Race-Python/screenshot.png)
 
 ---
 
